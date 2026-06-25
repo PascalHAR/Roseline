@@ -1108,6 +1108,184 @@
           cursor: none;
         }
       }
+      /* ==========================
+   MOBILE RESPONSIVE FIXES
+   ========================== */
+
+      @media screen and (max-width: 768px) {
+        html,
+        body {
+          width: 100%;
+          min-height: 100vh;
+          overflow-x: hidden;
+          overflow-y: auto;
+          cursor: auto;
+        }
+
+        /* Hide desktop cursor effects */
+        #cd,
+        #cr {
+          display: none !important;
+        }
+
+        /* Glass cards */
+        .gc {
+          width: 95%;
+          padding: 20px;
+          border-radius: 18px;
+        }
+
+        /* Hero section */
+        .hero-name {
+          font-size: clamp(2.8rem, 12vw, 5rem);
+          line-height: 1.1;
+        }
+
+        .hero-title {
+          font-size: clamp(1.2rem, 5vw, 2rem);
+        }
+
+        /* Buttons */
+        .gbtn {
+          width: 100%;
+          max-width: 280px;
+          padding: 14px 20px;
+          font-size: 0.8rem;
+        }
+
+        /* Gallery */
+        .carousel {
+          max-width: 100%;
+        }
+
+        .car-track {
+          height: 260px;
+        }
+
+        .polaroid {
+          width: 190px;
+          padding: 10px;
+        }
+
+        .pimg {
+          width: 170px;
+          height: 170px;
+        }
+
+        .pcap {
+          font-size: 0.8rem;
+        }
+
+        /* Message panel */
+        .msg-body {
+          line-height: 1.7;
+          font-size: 0.95rem;
+        }
+
+        /* Navigation dots */
+        #dots {
+          right: 8px;
+          gap: 8px;
+        }
+
+        /* Music button */
+        #mb {
+          width: 44px;
+          height: 44px;
+          bottom: 15px;
+          right: 15px;
+        }
+
+        /* Credits */
+        #cscroll {
+          padding: 0 15px;
+        }
+
+        .c-para {
+          font-size: 1rem;
+          line-height: 1.8;
+        }
+
+        /* Balloons */
+        .balloon {
+          font-size: 1.8rem;
+        }
+
+        /* Reduce animations for performance */
+        .petal:nth-child(n + 10),
+        .balloon:nth-child(n + 8) {
+          display: none;
+        }
+      }
+
+      /* Small phones */
+      @media screen and (max-width: 480px) {
+        #p0 h1 {
+          font-size: 2rem;
+        }
+
+        #p0 p {
+          font-size: 0.9rem;
+        }
+
+        .hero-name {
+          font-size: 3rem;
+        }
+
+        .hero-title {
+          font-size: 1.3rem;
+        }
+
+        .car-track {
+          height: 220px;
+        }
+
+        .polaroid {
+          width: 170px;
+        }
+
+        .pimg {
+          width: 150px;
+          height: 150px;
+        }
+
+        .big-heart {
+          font-size: 4rem;
+        }
+
+        .ht-title {
+          font-size: 1.4rem;
+        }
+      }
+
+      /* Very small phones */
+      @media screen and (max-width: 360px) {
+        .hero-name {
+          font-size: 2.5rem;
+        }
+
+        .hero-title {
+          font-size: 1.1rem;
+        }
+
+        .gc {
+          padding: 15px;
+        }
+
+        .polaroid {
+          width: 150px;
+        }
+
+        .pimg {
+          width: 130px;
+          height: 130px;
+        }
+
+        .gbtn {
+          font-size: 0.7rem;
+          padding: 12px 16px;
+        }
+      }
     </style>
   </head>
   <body>
